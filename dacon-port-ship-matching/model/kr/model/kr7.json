@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "enabled": true,
+ "name": "kr7",
+ "files": {
+  "kr7.py": "53c5944c4ad184ae66fded1c4eafe62226871e377e718b9a11b4e231100fb915",
+  "br2.py": "0648826a9b844f11569489eae26a0fd7dc1d68470aacde353ed6ba3c0bafd865",
+  "gate_cd.py": "1cef67db552bfbc3bc53a1279d7287f80ac00e4fb0ed3a564b8321805f64623e",
+  "translit.py": "dd537f94335d29db5cc6eba8c8505aa52a9c870f35b9daad8a21d09d651c2d66"
+ },
+ "cfg": {
+  "version": 1,
+  "M": 8,
+  "N": 30,
+  "win": 0.2,
+  "k": 1,
+  "lam": 16.0,
+  "dlt": 0.3,
+  "mu": 0.25,
+  "keep_exact": true
+ }
+}
