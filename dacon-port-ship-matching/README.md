@@ -6,6 +6,8 @@ This AI finds the real ship. It is right 92 times out of 100.
 
 **Accuracy: 92.2%** on the public leaderboard (score 0.9223, final submission).
 
+![Contest leaderboard: our team's score 0.9223](leaderboard.png)
+
 ## In plain words (for non-engineers)
 
 Korean ports keep a log of every ship that comes in and goes out.
