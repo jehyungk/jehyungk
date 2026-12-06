@@ -1,5 +1,9 @@
 # Ship Name Matching — Port AI Contest (Dacon, 2026)
 
+Ships come to a port. People write each ship's name by hand. Sometimes they spell it wrong.
+Sometimes they write a short name or an old name. Then one ship looks like many ships.
+This AI finds the real ship. It is right 92 times out of 100.
+
 **Accuracy: 92.2%** on the public leaderboard (score 0.9223, final submission).
 
 ## In plain words (for non-engineers)
